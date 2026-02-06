@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar {
+    display: flex;
+    padding: 17px 17px 17px 17px;
+    width: 1275px;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    margin-top: 5px;
+
+
+}
+
+.child1 {
+    margin-left: 160px;
+    margin-right: 40px;
+}
+
+.child2 {
+    margin-right: 40px;
+}
+
+.child3 {
+    margin-right: 40px;
+}
+
+.child4 {
+    margin-right: 40px;
+}
+
+.child5 {
+    margin-right: 40px;
+}
+
+.child6 {
+    margin-left: 140px;
+    font-size: small;
+    font-weight: bold;
+}
+
+.child7 {
+    color: red;
+    margin-left: 20px;
+    font-size: small;
+    font-weight: bold;
+    border: 2px solid;
+    border-radius: 20px;
+    padding: 10px;
+    width: 110px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.left {
+    font-family: sans-serif;
+    margin-top: 100px;
+    margin-left: 100px;
+    font-size: larger;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.p1 {
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.button {
+    transform: translateY(-5px) scale(1.05);
+    background-color: red;
+    color: white;
+    height: 40px;
+    width: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    border: 0px;
+    margin-top: 30px;
+    font-weight: bold;
+    
+}
+.right-img{
+    width: 400px;
+    margin-left: 150px;
+}
+.stats{
+    margin-top: 50px;
+}
+.stats-box {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icon-circle {
+  width: 30px;
+  height: 30px;
+  background: rgba(245, 56, 56, 0.1);
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-circle img {
+  width: 25px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.stat-text h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0b132a;
+}
+
+.stat-text p {
+  color: #4f5665;
+  font-size: 14px;
+}
+
+.divider {
+  width: 1px;
+  height: 60px;
+  background: #eee;
+}
